@@ -1,1 +1,1 @@
-print("hello dosto kya haal chal hello buddfy how are youy")
+print("hello friends how are you")
